@@ -90,17 +90,18 @@
 
       // angle-down/up background-image
       & > span.contao-nav--dropdown-toggle:after {
-        background-image: url(../icons/angle-down.svg);
-        background-repeat: no-repeat;
-        background-position: center;
-        background-size: contain;
+        /** Allow dark and light theme **/
+        mask-image: url(../icons/angle-down.svg);
+        mask-size: contain;
+        mask-repeat: no-repeat;
+        mask-position: center;
+        background-color: var(--contao-nav--color-level-1);
         height: 12px;
         width: 16px;
         display: inline-flex;
         align-items: stretch;
         content: "";
         margin-left: 0.25rem;
-        color: #000;
         transition: transform 0.3s ease-in-out;
       }
 
