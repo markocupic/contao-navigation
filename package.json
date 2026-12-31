@@ -11,8 +11,7 @@
     "build": "encore production --progress"
   },
   "license": "MIT",
-  "dependencies": {
-  },
+  "dependencies": {},
   "devDependencies": {
     "@babel/preset-env": "*",
     "@symfony/webpack-encore": "^5.0",
@@ -35,5 +34,9 @@
     "doc": "docs",
     "test": "tests"
   },
-  "author": "Marko Cupic"
+  "author": "Marko Cupic",
+  "overrides": {
+    "css-select": "^7.0.0",
+    "htmlparser2": "^12.0.0"
+  }
 }
